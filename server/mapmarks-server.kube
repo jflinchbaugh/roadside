@@ -3,6 +3,7 @@ WantedBy=default.target
 
 [Unit]
 Description=mapmarks server
+OnFailure=notify-failure@%n.service
 
 [Kube]
 Yaml=mapmarks-server.yaml
