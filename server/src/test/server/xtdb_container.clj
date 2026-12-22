@@ -9,8 +9,8 @@
     (tc/start!
       (tc/create {:image-name "ghcr.io/xtdb/xtdb:2.1.0"
                   :exposed-ports [5432]
-                  :wait-for {:strategy :log
-                             :message "XTDB started"}}))))
+                  :wait-for {:wait-strategy :log
+                             :message "Node started"}}))))
 
 (defn with-xtdb-client [f]
   (let [started-container @xtdb-container
